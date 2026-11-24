@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a ceremony | Buna bet</title>
+</head>
+<body>
+    <header>
+        <p>
+            <a href="index.html">Buna bet</a> <span lang="am">ቡና ቤት</span>
+        </p>
+        <nav aria-label="main navigation">
+            <ul>
+                <li><a href="indx.html" target="_blank">Home</a></li>
+                <li><a href="menu.html" target="_blank">Menu</a></li>
+                <li>
+                    <a href="booking.html">Book a ceremony</a>
+                </li>
+                <li>
+                    <a href="about.html" target="_blank">About us</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Book a Buna Ceremony</h1>
+        <p>Invite family and friends for a traditional coffee ceremony at Buna Bet. Fields marked (required) must be filled in.</p>
+        <form action="">
+           <fieldset>
+            <legend>Your Details</legend>
+            <div>
+             <label for="guest-name">Full name (required)</label> <br>
+            <input type="text" id="guest-name" name="guest_name" placeholder="enter your name" minlength="2" autocomplete="name" required>
+           </div>
+           <div>
+             <label for="guest-email">Email</label><br>
+            <input type="email" id="guest-email" name="guest_email" autocomplete="email">
+           </div>
+
+           <div>
+            <label for="guest_phone">Phone Number(Required)</label> <br>
+            <input type="tel" id="guest_phone" required name="guest_phone" autocomplete="tel" placeholder="090000000">
+           </div>
+           </fieldset>
+           <fieldset>
+            <legend>Your booking</legend>
+            <div>
+                <label for="visit-date">Date (required)</label> <br>
+                <input type="date" id="visit-date" required name=""visit_date>
+            </div>
+
+            <div>
+                <label for="visit-time">Time</label><br>
+                <input type="time" id="viait-time" name="visit_time" min="06:40" max="18:30">
+            </div>
+            <div>
+                <label for="guests">Number of guests</label><br>
+                <input type="number" id="guests" name="guests" min="1" max="10" value="3">
+            </div>
+
+            <div>
+                <label for="seating">Seating</label><br>
+                <select name="seating" id="seating">
+                    <option value="" disabled selected>Choose a place</option>
+                    <optgroup label="Indoor">
+                        <option value="main-hall" >Main Hall</option>
+                        <option value="family-room">Family room</option>
+                    </optgroup>
+                    <optgroup label="Outdoor">
+                        <option value="garden" >Garden</option>
+                    </optgroup>
+                </select>
+            </div>
+           </fieldset>
+           <fieldset>
+            <legend>Cermony style</legend>
+                <div>
+                    <input type="radio" id="style-full" name="style" value="full" checked>
+                    <label for="">Full ceremony: three rounds (abol, tona and baraka)</label>
+                </div>
+                <div>
+                    <input type="radio" id="style-short" name="style" value="short">
+                    <label for="style-short">Short ceremony: one round</label>
+                </div>
+           </fieldset>
+           <fieldset>
+            <legend>Extras</legend>
+            <div>
+                <input type="checkbox" id="extra-popcorn" name="extras" value="sambusa">
+                <label for="extra-popcorn">Popcorn (fendisha)</label>
+            </div>
+            <div>
+                <input type="checkbox" id="extra-kolo" value="kolo" name="extras">
+                <label for="extra-kolo">Kolo (roasted barley)</label>
+            </div>
+            <div>
+                <input type="checkbox" id="extra-sambusa" value="sambusa" name="extras">
+                <label for="extra-sambusa">Sambusa plate</label>
+            </div>
+           </fieldset>
+           <div>
+            <label for="notes">Special requests</label><br>
+            <textarea name="notes" id="notes" rows="6" cols="60" maxlength="500" placeholder="write your note here"></textarea>
+           </div>
+
+           <div>
+            <input type="checkbox" id="news" name="news" value="yes">
+            <label for="news">Send me news about ceremony days</label>
+           </div>
+           <button type="submit">Book Seremoney</button>
+           <button type="reset">Clear the form</button>
+
+        </form>
+    </main>
+    <footer>
+        <nav aria-label="footer navigation">
+            <ul>
+                <li>
+                    <a href="index.html">Back to home</a>
+                </li>
+                <li>
+                    <a href="about.html">Our story</a>
+                </li>
+            </ul>
+        </nav>
+        <p>Buna bet <br> Bole Road, Addis Ababa <br> open dily 6:30 to 20:00</p>
+        <p> &copy; 2026 Buna bet</p>
+    </footer>
+</body>
+</html>
