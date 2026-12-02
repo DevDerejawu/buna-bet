@@ -1,11 +1,14 @@
 .cards{
-    display:flex;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
     gap: 20px;
-    flex-wrap: wrap;
+}
+
+.cards .wider-card{
+    grid-column: span 2;
 }
 
 .card {
-    max-width: 390px;
     border: solid rgb(217, 131, 131, 0.5) 1px;
     border-radius: 13px;
     padding: 16px;
