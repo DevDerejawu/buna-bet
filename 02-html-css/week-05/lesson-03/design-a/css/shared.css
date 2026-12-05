@@ -16,10 +16,13 @@ body {
     padding:0;
     margin: 2px 0;
 }
+header{
+    padding: 0 40px;
+}
 
 main{
-    padding: 0 30px;
-    margin: 2px 20px;
+    max-width: 890px;
+    margin: 0 auto;
 }
 
 h2{

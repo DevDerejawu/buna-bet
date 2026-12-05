@@ -1,11 +1,16 @@
 .cards{
-    display:flex;
+    display:grid;
     gap: 20px;
-    flex-wrap: wrap;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    
+}
+
+.cards .wider-card{
+    grid-column: span 2;
 }
 
 .card {
-    max-width: 390px;
+    min-width: 300px;
     border: solid rgb(217, 131, 131, 0.5) 1px;
     border-radius: 13px;
     padding: 16px;
@@ -53,5 +58,8 @@
 @media(max-width: 700px){
     .card h3{
         font-size: 1rem;
+    }
+    .cards .wider-card{
+        grid-column: span 1;
     }
 }
