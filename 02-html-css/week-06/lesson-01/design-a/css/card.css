@@ -10,7 +10,6 @@
 }
 
 .card {
-    min-width: 300px;
     border: solid rgb(217, 131, 131, 0.5) 1px;
     border-radius: 13px;
     padding: 16px;
