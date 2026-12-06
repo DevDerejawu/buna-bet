@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>solar system</title>
+
+    <style>
+
+        body{
+            min-height: 100vh;
+            display:flex;
+            background-color: black;
+            justify-content: center;
+            align-items: center;
+
+
+        }
+
+        .solar-system{
+            width: 350px;
+            height: 350px;
+            position:relative;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .sun{
+            width: 62px;
+            height: 62px;
+            background-color: orange;
+            border-radius: 50%;
+        }
+
+        .orbit{
+            width: 260px;
+            height: 260px;
+            border: 1px solid gray;
+            border-radius: 50%;
+            position: absolute;
+            animation: orbit 2s linear infinite;
+        }
+
+        .planet{
+            width:30px;
+            height: 30px;
+            background-color: blue;
+            border-radius: 50%;
+            position:absolute;
+            top:-13px;
+            left:50%;
+        }
+
+        @keyframes orbit {
+            0%{
+                transform: rotate(0deg);
+            } 100%{
+                transform: rotate(360deg)
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="solar-system">
+        <div class="sun"></div>
+        <div class="orbit">
+            <div class="planet"></div>
+        </div>
+    </div>
+</body>
+</html>

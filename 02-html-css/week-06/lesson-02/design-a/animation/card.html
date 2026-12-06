@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card animation</title>
+
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: white;
+            min-height: 100vh;
+        }
+
+        .card {
+            width: 300px;
+            padding: 20px;
+            background-color: white;
+            border-radius: 13px;
+            animation: jump 1s linear;
+        }
+
+        .card img{
+            width:100%;
+            border-radius: 10px;
+        }
+
+
+        @keyframes jump {
+            0% {
+                opacity: 0;
+                transform: translateY(0);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(-20px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=500" alt="Coffee">
+        <h2>Enjoy Your Coffee</h2>
+        <p>Coffee gives you energy and makes your day better.</p>
+        <button>Explore more</button>
+    </div>
+</body>
+
+</html>
